@@ -1,0 +1,31 @@
+Upload each file to Imgur, copy its DIRECT link (https://i.imgur.com/xxxxx.jpg or .png),
+then find/replace the placeholder with that link.
+
+STYLE SHEET (thugh-research-journal-style.css)
+  PARCH-01-URL  ->  parchment-01.jpg   (appears twice in the style sheet: replace both)
+  PARCH-02-URL  ->  parchment-02.jpg
+  PARCH-03-URL  ->  parchment-03.jpg
+  PARCH-04-URL  ->  parchment-04.jpg
+  PARCH-05-URL  ->  parchment-05.jpg
+  PARCH-06-URL  ->  parchment-06.jpg   (not used yet)
+  PARCH-07-URL  ->  parchment-07.jpg
+  PARCH-08-URL  ->  parchment-08.jpg   (not used yet)
+  PARCH-09-URL  ->  parchment-09.jpg
+  PARCH-10-URL  ->  parchment-10.jpg   (not used yet)
+  PARCH-11-URL  ->  parchment-11.jpg   (not used yet)
+  PARCH-12-URL  ->  parchment-12.jpg
+  PARCH-13-URL  ->  parchment-13.jpg   (not used yet)
+  PARCH-14-URL  ->  parchment-14.jpg
+  PARCH-15-URL  ->  parchment-15.jpg
+  PARCH-16-URL  ->  parchment-16.jpg   (not used yet)
+
+BREW TEXT (thugh-research-journal-spells.md)
+  AOE-AURA-URL               ->  aoe-aura.png               (2 places)
+  AOE-SELF-URL               ->  aoe-self.png               (4 places)
+  AOE-LINE-URL               ->  aoe-line.png               (2 places)
+  AOE-CYLINDER-URL           ->  aoe-cylinder.png
+  AOE-PROJECTILE-RADIUS-URL  ->  aoe-projectile-radius.png
+  HANDSIGNS-MAGELIGHT-URL    ->  magelight-handsigns.png
+
+The "not used yet" parchments can be skipped for now; pages only use them once a
+\page line names them.
